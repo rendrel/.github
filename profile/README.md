@@ -9,4 +9,4 @@ We build tools for people who design and code with AI agents.
 
 A web design skill for coding agents. Start with a rough brief. Considered guides your agent through the questions that shape the site, the references worth studying, and the details to check in a browser.
 
-[Get Considered on GitHub ↗](https://github.com/rendrel/considered#readme)
+[Explore the live designs ↗](https://rendrel.github.io/) · [Get Considered on GitHub ↗](https://github.com/rendrel/considered#readme)
